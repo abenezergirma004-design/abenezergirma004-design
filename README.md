@@ -73,12 +73,11 @@ Building ideas into practical solutions, one project at a time.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=abenezergirma004-design&show_icons=true&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=abenezergirma004-design&show_icons=true&theme=github_dark&hide_border=true" height="180" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abenezergirma004-design&layout=compact&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abenezergirma004-design&layout=compact&theme=github_dark&hide_border=true" height="180" />
 
 </div>
-
 ---
 
 ## Connect With Me
